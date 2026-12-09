@@ -1,5 +1,9 @@
 # SpreadLayer — Zero-Auth Remote MCP & Dual-Format DeFi Terminal
 
+[![SpreadLayer MCP server](https://glama.ai/mcp/servers/ticklayer/spreadlayer/badge)](https://glama.ai/mcp/servers/ticklayer/spreadlayer)
+
+Browse tools, inspect the quality score, or test SpreadLayer online with MCP Inspector on its [Glama MCP Server listing](https://glama.ai/mcp/servers/ticklayer/spreadlayer).
+
 **Live Terminal:** [https://spreadlayer.com](https://spreadlayer.com) · **Remote MCP:** `https://spreadlayer.com/mcp` · **Agent Index:** [llms.txt](https://spreadlayer.com/llms.txt) · **Skill:** [skill.md](https://spreadlayer.com/skill.md)
 
 Real-time perpetual funding arbitrage, CEX/DEX spot spreads, multi-pool DEX liquidity & slippage clips, cross-chain bridge quotes, and quality-gated DeFi yields across **3,556+ canonical routes** plus infinite on-demand contract and bridge-size lookups — served from the Cloudflare edge in sub-50ms with zero authentication required.

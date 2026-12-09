@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.spreadlayer/spreadlayer",
+  "title": "SpreadLayer",
+  "description": "Zero-auth DeFi terminal for perp funding arb, CEX/DEX spreads, DEX liquidity, bridges, and yields.",
+  "version": "2.0.0",
+  "websiteUrl": "https://spreadlayer.com",
+  "repository": {
+    "url": "https://github.com/ticklayer/spreadlayer",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spreadlayer.com/mcp"
+    }
+  ]
+}
